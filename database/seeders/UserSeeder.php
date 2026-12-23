@@ -12,7 +12,7 @@ class UserSeeder extends Seeder
     {
         \App\Models\User::create([
             'name' => 'Yuji',
-            'email' => 'yujioda1703@gmail.com',
+            'email' => 'yuji@gmail.com',
             'password' => bcrypt('12345678'),
         ]);
     }

@@ -95,6 +95,14 @@ class EpisodeTitlesSeeder extends Seeder
             [4, 9, 'Zangai', 'Subaru acaba perdido no subsolo após tentar fugir da torre, e encontra uma cena terrível ao voltar.'],
             [4, 10, 'Satsujin wa Kuse ni Naru', 'Logo após Subaru descobrir o cadáver de Meili, Beatrice encontra um livro com o nome de Meili no arquivo.'],
             [4, 11, 'Re:Zero kara Hajimaru Isekai Seikatsu', 'Subaru e sua equipe se aventuram nas Dunas de Auguria em busca de um homem sábio que possa ajudar a resgatar seus amigos.'],
+            [4, 12, 'Kore kara no Hanashi', 'Depois de acordar sem memórias novamente, Subaru decide salvar Meili dessa vez.'],
+            [4, 13, 'Tachinasai', 'Subaru decide ler o livro dos mortos de Reid em busca de um modo de derrotá-lo.'],
+            [4, 14, 'Itsutsu no Shougai', 'Subaru deixa o corredor de memórias e descobre bestas demoníacas atacando a torre.'],
+            [4, 15, 'Ichizu na Hoshi', 'Subaru procura uma maneira de lidar com Reid, Gula, as bestas demoníacas e o escorpião gigante atacando a torre.'],
+            [4, 16, 'Natsuki Subaru lê seu livro dos mortos e se reúne com seu eu do passado.'],
+            [4, 17, 'Guddo Ruzaa', 'Com suas memórias de volta, Subaru parte para conquistar a torre de uma vez por todas.'],
+            [4, 18, 'Ram', 'Emilia confronta o desafio final da torre enquanto Ram luta com Rye.'],
+            [4, 19, 'Shaula/Eiyuu', 'Enquanto Emilia enfrenta o Dragão Divino Volcanica, Subaru e companhia devem lidar com Shaula.']
         ];
 
         foreach ($episodes as [$seasonId, $number, $title, $synopsis]) {

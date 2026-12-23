@@ -29,14 +29,14 @@
                 <div class="flex flex-col gap-4">
                     @foreach ($season->episodes->sortBy('number') as $episode)
                         <div class="flex h-50 bg-zinc-800 rounded-lg border border-gray-700 overflow-hidden hover:border-accent transition">
-                            {{-- Imagem --}}
+                            {{-- imagem --}}
                             <img
                                 src="{{ asset('images/episodes-preview/s' . $season->number . '-ep' . $episode->number . '.jpg') }}"
                                 alt="S{{ $season->number }}E{{ $episode->number }}"
                                 class="w-80 max-w-80 h-full object-cover shrink-0 bg-zinc-700 mr-4"
                                 onerror="this.src='{{ asset('images/episodes-preview/placeholder.jpeg') }}'">
 
-                            {{-- Info --}}
+                            {{-- info --}}
                             <div class="flex flex-col justify-between p-3 flex-1">
                                 <div>
                                     <h3 class="font-bold text-lg justify-self-start">
